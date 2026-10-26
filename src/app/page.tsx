@@ -732,6 +732,7 @@ function Footer() {
         {/* Bottom: copyright */}
         <div className="border-t border-line-dark py-[22px] flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs text-[#8a909a]">
           <div>&copy; {new Date().getFullYear()} Approved Expandable Homes. All Rights Reserved.</div>
+          <div>Website by <a href="https://www.seammedia.com.au/" className="underline-offset-2 hover:underline">Seam Media</a></div>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white/60 transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white/60 transition-colors">Terms &amp; Conditions</a>

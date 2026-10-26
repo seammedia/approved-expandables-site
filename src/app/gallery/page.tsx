@@ -150,6 +150,7 @@ export default function GalleryPage() {
             <p>0415 228 171</p>
             <p>answers@approvedexpandables.com</p>
             <p className="mt-2">&copy; {new Date().getFullYear()} Approved Expandable Homes.</p>
+            <p className="mt-2">Website by <a href="https://www.seammedia.com.au/" className="underline-offset-2 hover:underline">Seam Media</a></p>
           </div>
         </div>
       </footer>
