@@ -416,50 +416,8 @@ function MeetBrett() {
             </a>
           </div>
           <div>
-            {/* Upcoming consultation card */}
-            <div className="bg-paper rounded-[6px] border border-line p-8 lg:p-10 shadow-[0_1px_0_rgba(0,0,0,0.02)]">
-              <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 rounded-full bg-gold flex items-center justify-center">
-                  <svg className="w-5 h-5 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <h3 className="text-lg font-bold text-ink">Upcoming Consultation Day</h3>
-              </div>
-              <div className="grid sm:grid-cols-2 gap-6">
-                <div>
-                  <div className="flex items-center gap-3 mb-4">
-                    <svg className="w-5 h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                    </svg>
-                    <div>
-                      <p className="text-sm font-bold text-ink">Saturday, August 8</p>
-                      <p className="text-xs text-muted">9:00 AM - 12:00 PM</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <svg className="w-5 h-5 text-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
-                    <div>
-                      <p className="text-sm font-bold text-ink">Expandihome Display Offices</p>
-                      <p className="text-xs text-muted">43 Cairns St, Loganholme QLD 4129</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="flex flex-col justify-between">
-                  <p className="text-[13.5px] text-muted leading-relaxed">
-                    A representative will be available to discuss your Class 1a approval questions. Appointments can be made by email before the session.
-                  </p>
-                  <a href="mailto:answers@approvedexpandables.com?subject=Class%201a%20consultation%20appointment%20-%20August%208" className="inline-flex items-center justify-center gap-2.5 mt-4 bg-gold hover:bg-gold-soft text-navy px-6 py-3 rounded-[3px] text-[13px] font-semibold tracking-[0.08em] uppercase transition-colors group">
-                    Make an Appointment <span className="inline-block transition-transform group-hover:translate-x-[3px]">&rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
             {/* Info note about cyclone builds */}
-            <div className="mt-4 flex items-start gap-3 bg-paper rounded-[6px] p-5 shadow-[0_1px_0_rgba(0,0,0,0.02)]">
+            <div className="flex items-start gap-3 bg-paper rounded-[6px] p-5 shadow-[0_1px_0_rgba(0,0,0,0.02)]">
               <svg className="w-5 h-5 text-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
