@@ -30,7 +30,7 @@ function Header() {
           <a href="#about" className="text-white hover:text-gold transition-colors text-[13.5px] font-medium">About Us</a>
           <Link href="/gallery" className="text-white hover:text-gold transition-colors text-[13.5px] font-medium">Gallery</Link>
           <a href="#faqs" className="text-white hover:text-gold transition-colors text-[13.5px] font-medium">FAQs</a>
-          <a href="#meet-brett" className="text-white hover:text-gold transition-colors text-[13.5px] font-medium">Meet Brett</a>
+          <a href="#approvals" className="text-white hover:text-gold transition-colors text-[13.5px] font-medium">Approvals</a>
           <a href="#contact" className="inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-soft text-navy px-[26px] py-3.5 rounded-[3px] text-[13px] font-semibold tracking-[0.08em] uppercase transition-colors">
             Get a Quote
           </a>
@@ -52,7 +52,7 @@ function Header() {
           <a href="#about" onClick={() => setMobileOpen(false)} className="block py-3 text-white hover:text-gold text-sm">About Us</a>
           <Link href="/gallery" onClick={() => setMobileOpen(false)} className="block py-3 text-white hover:text-gold text-sm">Gallery</Link>
           <a href="#faqs" onClick={() => setMobileOpen(false)} className="block py-3 text-white hover:text-gold text-sm">FAQs</a>
-          <a href="#meet-brett" onClick={() => setMobileOpen(false)} className="block py-3 text-white hover:text-gold text-sm">Meet Brett</a>
+          <a href="#approvals" onClick={() => setMobileOpen(false)} className="block py-3 text-white hover:text-gold text-sm">Approvals</a>
           <a href="#contact" onClick={() => setMobileOpen(false)} className="block mt-2 bg-gold text-navy px-6 py-3 rounded-[3px] text-[13px] font-semibold tracking-[0.08em] uppercase text-center">Get a Quote</a>
         </div>
       )}
@@ -98,7 +98,7 @@ function Hero() {
 
         {/* Cyclone Rating Announcement */}
         <div className="mt-8 max-w-[520px]">
-          <a href="#meet-brett" className="group flex items-center gap-3.5 bg-white/10 backdrop-blur-sm border border-white/20 rounded-[6px] px-5 py-3.5 transition-all hover:bg-white/15 hover:border-gold/40">
+          <a href="#approvals" className="group flex items-center gap-3.5 bg-white/10 backdrop-blur-sm border border-white/20 rounded-[6px] px-5 py-3.5 transition-all hover:bg-white/15 hover:border-gold/40">
             <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center">
               <svg className="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
                 <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2" />
@@ -401,16 +401,16 @@ function HowItWorks() {
   );
 }
 
-/* ───────────────────────── MEET BRETT ───────────────────────── */
-function MeetBrett() {
+/* ───────────────────────── COUNCIL APPROVALS ───────────────────────── */
+function CouncilApprovals() {
   return (
-    <section id="meet-brett" className="py-20 bg-bg">
+    <section id="approvals" className="py-20 bg-bg">
       <div className="max-w-[1280px] mx-auto px-5 md:px-10">
         <div className="grid lg:grid-cols-[240px_1fr] gap-8 items-start">
           <div className="pr-6">
-            <h2 className="text-base font-bold tracking-[0.18em] uppercase text-ink mb-3.5">Meet Brett</h2>
+            <h2 className="text-base font-bold tracking-[0.18em] uppercase text-ink mb-3.5">Council Approvals</h2>
             <p className="text-[13.5px] text-muted leading-relaxed mb-5">
-              Your dedicated building approval specialist. Brett partners exclusively with Expandihome to handle cyclone-rated and regular Class 1a council-approved homes across Australia.
+              Your dedicated building approval specialists. We partner exclusively with Expandihome to handle cyclone-rated and regular Class 1a council-approved homes across Australia.
             </p>
             <a href="#contact" className="inline-flex items-center justify-center gap-2.5 border-[1.5px] border-gold text-gold px-[18px] py-[11px] rounded-[3px] text-[11px] font-semibold tracking-[0.08em] uppercase transition-colors hover:bg-gold hover:text-navy group">
               Ask a Question <span className="inline-block transition-transform group-hover:translate-x-[3px]">&rarr;</span>
@@ -423,7 +423,7 @@ function MeetBrett() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
               <p className="text-[13.5px] text-muted leading-relaxed">
-                <span className="font-semibold text-ink">Cyclone-rated builds available</span> - We offer cyclone-rated expandable homes for coastal northern Australia above Bundaberg, QLD. Ask Brett about certification requirements for your region.
+                <span className="font-semibold text-ink">Cyclone-rated builds available</span> - We offer cyclone-rated expandable homes for coastal northern Australia above Bundaberg, QLD. Ask our representative about certification requirements for your region.
               </p>
             </div>
           </div>
@@ -527,10 +527,10 @@ function FAQSection() {
     { q: "Are your homes council approved?", a: "Yes, all our homes are designed and engineered to meet Class 1a building standards. We handle the full council approval process for you." },
     { q: "What is included in the base price?", a: "The base price includes the complete home structure, internal fit-out, kitchen, bathroom, flooring, and standard finishes. Council approval fees are additional." },
     { q: "How long does delivery take?", a: "From order to delivery is approximately 90 days. Your home is built overseas while we work to complete your council approval and site preparation, so everything is ready when your home arrives." },
-    { q: "Do I need council approval on my block?", a: "Yes, council approval is required for all permanent dwellings. Brett handles the entire approval and certification process for you as part of our service." },
+    { q: "Do I need council approval on my block?", a: "Yes, council approval is required for all permanent dwellings. We handle the entire approval and certification process for you as part of our service." },
     { q: "Can I customise the layout and finishes?", a: "Absolutely. You can choose your layout, cladding, flooring, window styles, and accessories to create a home that suits your needs." },
     { q: "How long does installation take?", a: "Installation is typically completed within 1-2 days once your site is prepared and the home arrives. Our team manages the full setup process." },
-    { q: "Do you offer cyclone-rated homes?", a: "Yes, we offer cyclone-rated builds for coastal northern Australia above Bundaberg. Brett works exclusively with Expandihome to ensure your home meets all cyclone rating requirements and Class 1a standards for your region." },
+    { q: "Do you offer cyclone-rated homes?", a: "Yes, we offer cyclone-rated builds for coastal northern Australia above Bundaberg. We work exclusively with Expandihome to ensure your home meets all cyclone rating requirements and Class 1a standards for your region." },
     { q: "Who builds the home?", a: "Your home is manufactured by Expandihome, our exclusive partner. Approved Expandable Homes handles all council approvals, engineering certification, and ensures your home meets Class 1a standards - including cyclone ratings for northern coastal regions." },
   ];
 
@@ -638,7 +638,7 @@ function Footer() {
               <li><a href="#about" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">About Us</a></li>
               <li><Link href="/gallery" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Gallery</Link></li>
               <li><a href="#faqs" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">FAQs</a></li>
-              <li><a href="#meet-brett" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Meet Brett</a></li>
+              <li><a href="#approvals" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Approvals</a></li>
             </ul>
           </div>
 
@@ -649,7 +649,7 @@ function Footer() {
               <li><a href="#sizes" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">30ft Homes</a></li>
               <li><a href="#sizes" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">40ft Homes</a></li>
               <li><a href="#designs" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">All Designs</a></li>
-              <li><a href="#meet-brett" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Cyclone-Rated Builds</a></li>
+              <li><a href="#approvals" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Cyclone-Rated Builds</a></li>
               <li><a href="#about" className="text-[13px] text-[#b4b9bf] hover:text-gold transition-colors">Australia Wide Delivery</a></li>
             </ul>
           </div>
@@ -714,7 +714,7 @@ export default function Home() {
         <ExploreDesigns />
         <WhyChoose />
         <HowItWorks />
-        <MeetBrett />
+        <CouncilApprovals />
         <CustomiseSection />
         <FAQSection />
       </main>
