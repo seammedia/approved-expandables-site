@@ -81,7 +81,7 @@ function Hero() {
           <span className="text-gold">Expandable</span> Homes
         </h1>
         <div className="flex items-center gap-3.5 mt-6 mb-8 text-sm text-[#d7d9dc] flex-wrap">
-          <span><strong className="text-white">From $65,000</strong></span>
+          <span><strong className="text-white">From $55,000</strong></span>
           <span className="w-1 h-1 rounded-full bg-gold" />
           <span>1, 2 &amp; 3 Bedroom Layouts</span>
           <span className="w-1 h-1 rounded-full bg-gold" />
@@ -179,9 +179,9 @@ function FeatureStrip() {
 /* ───────────────────────── THREE SIZES ───────────────────────── */
 function ThreeSizes() {
   const sizes = [
-    { size: "20FT", img: "/images/size-20ft.jpeg", desc: "Perfect for studios, guest homes or compact living." },
-    { size: "30FT", img: "/images/size-30ft.jpeg", desc: "Ideal for couples and small families." },
-    { size: "40FT", img: "/images/size-40ft.jpeg", desc: "Spacious designs for growing families and modern living." },
+    { size: "20FT", price: "From $55,000", img: "/images/size-20ft.jpeg", desc: "Perfect for studios, guest homes or compact living." },
+    { size: "30FT", price: "From $70,000", img: "/images/size-30ft.jpeg", desc: "Ideal for couples and small families." },
+    { size: "40FT", price: "From $80,000", img: "/images/size-40ft.jpeg", desc: "Spacious designs for growing families and modern living." },
   ];
 
   return (
@@ -202,7 +202,8 @@ function ThreeSizes() {
                   <Image src={s.img} alt={`${s.size} Home`} width={480} height={270} className="w-full h-full object-cover transition-transform duration-600 group-hover:scale-[1.04]" />
                 </div>
                 <div className="p-5 pb-[22px]">
-                  <h3 className="text-base font-bold tracking-[0.12em] uppercase text-ink mb-2.5">{s.size} Homes</h3>
+                  <h3 className="text-base font-bold tracking-[0.12em] uppercase text-ink mb-1">{s.size} Homes</h3>
+                  <p className="text-[13px] font-semibold text-gold mb-2.5">{s.price}</p>
                   <p className="text-[13.5px] text-muted leading-[1.55] mb-4 min-h-[42px]">{s.desc}</p>
                   <a href="#customise" className="text-[11px] font-semibold tracking-[0.12em] uppercase text-gold hover:text-gold-2 inline-flex items-center gap-1.5">
                     View Details &rarr;
